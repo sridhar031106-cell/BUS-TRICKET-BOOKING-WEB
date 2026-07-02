@@ -1,0 +1,24 @@
+.page-notfound {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 238px);
+  padding: 44px 24px;
+}
+
+.notfound-card {
+  background: var(--surface);
+  border-radius: 32px;
+  padding: 64px 48px;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.notfound-card h1 {
+  font-size: clamp(4rem, 8vw, 6rem);
+  margin-bottom: 18px;
+}
+
+.notfound-card p {
+  color: var(--muted);
+  line-height: 1.75;
+}

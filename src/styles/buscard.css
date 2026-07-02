@@ -1,0 +1,140 @@
+.bus-card {
+  display: grid;
+  gap: 20px;
+  padding: 28px;
+  border-radius: 28px;
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.bus-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 28px 60px rgba(31, 41, 55, 0.08);
+}
+
+.bus-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.bus-operator {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.bus-type {
+  display: inline-flex;
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.bus-rating {
+  font-weight: 700;
+  color: var(--accent-dark);
+}
+
+.bus-card-body {
+  display: grid;
+  gap: 18px;
+}
+
+.bus-time-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 12px;
+}
+
+.bus-time-group strong {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--text);
+}
+
+.bus-time-group p {
+  color: var(--muted);
+}
+
+.bus-duration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--text);
+  padding: 14px 18px;
+  font-weight: 700;
+}
+
+.bus-route {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.bus-details-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: var(--muted);
+  justify-content: space-between;
+}
+
+.bus-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.bus-price {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.bus-tags span {
+  display: inline-flex;
+  gap: 4px;
+  margin-right: 10px;
+  color: var(--accent-dark);
+  font-size: 0.85rem;
+}
+
+.bus-action {
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+  color: white;
+  font-weight: 700;
+  transition: transform var(--transition), background var(--transition);
+}
+
+.bus-action:hover {
+  transform: translateY(-2px);
+  background: #1d4ed8;
+}
+
+@media (max-width: 720px) {
+  .bus-time-group {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+  .bus-card-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

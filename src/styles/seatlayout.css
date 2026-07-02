@@ -1,0 +1,66 @@
+.seat-layout {
+  display: grid;
+  gap: 24px;
+}
+
+.seat-layout-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.seat-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: center;
+}
+
+.seat-group {
+  display: grid;
+  gap: 12px;
+}
+
+.seat-aisle {
+  width: 32px;
+  min-height: 100%;
+}
+
+.seat-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.legend-dot.selected {
+  background: var(--accent);
+}
+
+.legend-dot.available {
+  background: rgba(37, 99, 235, 0.12);
+  border: 1px solid rgba(37, 99, 235, 0.24);
+}
+
+.legend-dot.unavailable {
+  background: #e2e8f0;
+}
+
+@media (max-width: 760px) {
+  .seat-row {
+    grid-template-columns: 1fr;
+  }
+
+  .seat-aisle {
+    display: none;
+  }
+}

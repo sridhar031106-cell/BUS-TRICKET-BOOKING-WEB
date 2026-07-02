@@ -1,0 +1,38 @@
+.page-seats {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr 380px;
+}
+
+.seats-layout-panel {
+  display: grid;
+  gap: 24px;
+  background: var(--surface);
+  padding: 32px;
+  border-radius: 28px;
+  box-shadow: var(--shadow-soft);
+}
+
+.seats-header {
+  display: grid;
+  gap: 12px;
+}
+
+.seats-header h2 {
+  font-size: clamp(2rem, 3vw, 2.4rem);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  color: var(--accent-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 980px) {
+  .page-seats {
+    grid-template-columns: 1fr;
+  }
+}

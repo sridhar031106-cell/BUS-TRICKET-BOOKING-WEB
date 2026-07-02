@@ -1,0 +1,39 @@
+.summary-card {
+  padding: 30px;
+  border-radius: 28px;
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 18px;
+}
+
+.summary-card h3 {
+  color: var(--accent-dark);
+  font-size: 1.05rem;
+}
+
+.summary-line,
+.summary-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(37, 99, 235, 0.12);
+}
+
+.summary-total {
+  border-bottom: none;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.summary-card strong {
+  color: var(--text);
+}
+
+@media (max-width: 840px) {
+  .summary-card {
+    margin-top: 24px;
+  }
+}

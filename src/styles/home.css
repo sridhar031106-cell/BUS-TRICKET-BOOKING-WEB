@@ -1,0 +1,42 @@
+.page-home {
+  display: grid;
+  gap: 36px;
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.home-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 0.9fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.home-intro {
+  display: grid;
+  gap: 16px;
+}
+
+.home-eyebrow {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.home-intro h2 {
+  font-size: clamp(3rem, 4vw, 4.2rem);
+  line-height: 1.02;
+}
+
+.home-intro p {
+  color: var(--muted);
+  max-width: 560px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .home-panel {
+    grid-template-columns: 1fr;
+  }
+}

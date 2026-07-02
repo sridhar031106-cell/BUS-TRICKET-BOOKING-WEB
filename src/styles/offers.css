@@ -1,0 +1,49 @@
+.offers-section {
+  padding: 44px;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.offer-card {
+  padding: 30px;
+  border-radius: 28px;
+  color: #fff;
+  min-height: 180px;
+  display: grid;
+  gap: 14px;
+}
+
+.offer-card.blue {
+  background: linear-gradient(180deg, #4a90e2, #2d71d1);
+}
+
+.offer-card.green {
+  background: linear-gradient(180deg, #34ba7d, #2b9565);
+}
+
+.offer-card.yellow {
+  background: linear-gradient(180deg, #f4b844, #d69a32);
+}
+
+.offer-card.red {
+  background: linear-gradient(180deg, #4a7bff, #2a5ed8);
+}
+
+.offer-card h5 {
+  margin-bottom: 12px;
+}
+
+.offer-card p {
+  margin: 0;
+  line-height: 1.7;
+}
+
+@media (max-width: 840px) {
+  .offer-grid {
+    grid-template-columns: 1fr;
+  }
+}
